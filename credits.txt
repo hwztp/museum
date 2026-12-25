@@ -26,4 +26,6 @@
 하늘(시간대·날씨), Poly Haven CC0: kloofendal_overcast_puresky, qwantani_sunset_puresky, qwantani_night_puresky, syferfontein_18d_clear_puresky
 빗소리: 직접 만든 잡음 합성
 
+실내 발소리: "stairwellwalk.wav" by j1987 (CC0) https://freesound.org/people/j1987/sounds/106133/
+
 엔진: Godot Engine 4.8 (MIT) https://godotengine.org/license
