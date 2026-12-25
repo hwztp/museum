@@ -1,0 +1,29 @@
+미술관 확장전 웹판: 메트로폴리탄 미술관을 본뜬 비공식 팬 제작 1인칭 맵
+실제 미술관과 관계가 없고 후원이나 승인을 받지 않았습니다.
+
+치수와 구조 자료 (눈과 자로만 참고)
+- 뉴욕시 랜드마크 보존위원회(LPC) 발표 자료 1000 Fifth Avenue: 2025-11-18(LPC-26-03235), 2021-02-09(LPC-21-04144), Beyer Blinder Belle
+- 미술관 공식 지도 maps.metmuseum.org (방 번호, 벽, 문 위치)
+- OpenStreetMap (건물 윤곽과 높이) © OpenStreetMap contributors, ODbL
+- Wikimedia Commons 사진 (그레이트 홀, 대계단, 외관, 162호, 153호, 회화실) - 참고만 하고 넣지 않음
+- 정면 현수막의 THE MET 로고: LPC 자료의 도안 (상표권: The Metropolitan Museum of Art)
+
+재질·하늘 (CC0, polyhaven.com)
+- oak_veneer_01, rough_linen, brushed_concrete_04, fabric_leather_02, velour_velvet, asphalt_02, granular_concrete, painted_plaster_wall, white_plaster_02, leafy_grass, brown_leather, japanese_zelkova_bark
+- 하늘 kloofendal_48d_partly_cloudy_puresky
+- 석회암, 테라초, 각력암, 대리석, 금박, 마루, 벽돌, 건물 외벽, 나뭇잎: 직접 생성 (제작/tex_*.py)
+
+모델
+- 건축, 기둥, 가구, 나무, 거리 물건: 직접 생성 (제작/*.py, Blender 4.5)
+- 자동차 (Sketchfab, 크기·재질·색을 고침)
+  베뉴: "2020 Hyundai Venue" by carzgfx, CC BY-SA 4.0  https://sketchfab.com/3d-models/90472979c9a24f31a432b58c06381085
+  투싼: "2015 Hyundai Tucson" by razor24, CC BY 4.0  https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589
+  포터: "Hyundai - Pother II (Bongo III)" by yunho98122810, CC BY 4.0  https://sketchfab.com/3d-models/3869c5bc8dff40ad97ee165ba31e0ee1
+
+소리: Kenney, Fantozzi 외 CC0 모음 + 직접 합성 (부천역 게임과 같은 묶음)
+글꼴: 나눔고딕 (SIL OFL)
+
+하늘(시간대·날씨), Poly Haven CC0: kloofendal_overcast_puresky, qwantani_sunset_puresky, qwantani_night_puresky, syferfontein_18d_clear_puresky
+빗소리: 직접 만든 잡음 합성
+
+엔진: Godot Engine 4.8 (MIT) https://godotengine.org/license
